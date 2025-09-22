@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+h1,h2,h3,h4,h5,h6,blockquote,th {
+    font-family: "PT Serif", sans-serif;
+}
+a,span {
+    text-decoration: none;
+    display: inline-block;
+}
+textarea {
+    resize: none;
+}
+html {
+    scroll-behavior: smooth;
+}
+:root {
+    /* constant colors */
+    --light: #ffffff;
+    --dark: #1F1C1C;
+    --gold: #AC844C;
+    --light-gold: #E2C6A0;
+    --secondary: #787878;
+    --light-secondary: #bfbfbf;
+    --black: #2F2F2F;
+}
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+.title {
+    font-size: 64px;
+    font-weight: 900;
+}
+.color-light {
+    color: var(--light);
+}
+.color-dark {
+    color: var(--dark);
+}
+.color-gold {
+    color: var(--gold);
+}
+.color-light-gold {
+    color: var(--light-gold);
+}
+.mb-53 {
+    margin-bottom: 53px;
+}
+.mb-101 {
+    margin-bottom: 101px;
+}
+.mb-73 {
+    margin-bottom: 73px;
+}
+.mb-119 {
+    margin-bottom: 119px;
+}
+.text-center {
+    text-align: center;
+}
+/* header */
+.header {
+    position: absolute;
+    width: 100%;
+    padding: 20px 0;
+    background-color: transparent;
+}
+.header-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo img {
+    width: 118px;
+}
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 37px;
+}
+.header-nav__link {
+    color: var(--light);
+    transition: 0.3s ease-in-out;
+}
+.header-nav__link:hover {
+    color: var(--light-secondary);
+}
+.header-nav__btn, .home-btn {
+    color: var(--light);
+    border: 1px solid var(--light);
+    padding: 10px 24px;
+    border-radius: 30px;
+    transition: 0.3s ease-in-out;
+}
+.header-nav__btn:hover, .home-btn:hover {
+    background-color: var(--light);
+    color: var(--dark);
+}
+/* header */
+
+
+/* home */
+.home {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,65%), rgba(0,0,0,65%)), url('../img/home-image.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.home-title, .home-content {
+    color: var(--light);
+    margin-bottom: 45px;
+}
+.home-title {
+    font-size: 64px;
+    font-weight: 900;
+}
+.home-content {
+    font-size: 18px;
+}
+.home-btn {
+    padding: 10px 27px;
+}
+/* home */
+
+
+/* about */
+.about {
+    min-height: 100vh;
+    background-color: var(--dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.about-content {
+    width: 524px;
+}
+.about-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.about-img {
+    position: absolute;
+    height: 100vh;
+    right: 0;
+}
+/* about */
+
+/* mission */
+.mission {
+    padding: 137px 0;
+    background-color: var(--gold);
+    text-align: center;
+}
+.mission blockquote {
+    color: var(--light-gold);
+    font-size: 48px;
+    font-weight: 900;
+}
+/* mission */
+
+/* team */
+.team {
+    min-height: 100vh;
+    background-color: var(--light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.team-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.team-member {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+.team-member__avatar {
+    /* width: 276px;
+    height: 276px;
+    object-fit: cover; */
+    border-radius: 50%;
+}
+.team-member__name {
+    font-weight: 900;
+    font-family: "PT Serif";
+}
+/* team */
+
+/* price */
+.price {
+    background: linear-gradient(rgba(0,0,0,45%),rgba(0,0,0,45%)), url('../img/price-image.png');
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.table {
+    width: 100%;
+    color: var(--light);
+}
+.table, .table tr, .table th, .table td {
+    border: 1px solid var(--light);
+    border-collapse: collapse;
+}
+.table th {
+    font-size: 24px;
+}
+.table td, .table th {
+    padding: 12px;
+}
+.table tr {
+    font-size: 18px;
+}
+/* price */
+
+
+/* contact */
+.contact {
+    min-height: 100vh;
+    background-color: var(--light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.contact-data {
+    display: flex;
+    flex-direction:column;
+    gap: 26px;
+}
+.contact-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.contact-list__item {
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.gis-btn {
+    background-color: var(--gold);
+    display: flex;
+    align-items: center;
+    width: 372px;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--light-gold);
+    font-weight: 800;
+}
+.form {
+    width: 660px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form-control {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.form-control label {
+    color: var(--dark);
+    font-weight: 800;
+}
+.form-control input, .form-control textarea {
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid var(--dark);
+}
+.form-control textarea {
+    padding-bottom: 30px;
+}
+.form-control input:focus, .form-control textarea:focus {
+    outline: none;
+    border: 1px solid var(--dark);
+}
+.form-control input::placeholder, .form-control textarea::placeholder {
+    font-size: 16px;
+}
+.form-message {
+    text-align: center;
+    color: var(--secondary);
+}
+.form-btn {
+    background-color: var(--light);
+    cursor: pointer;
+    text-align: center;
+    margin: 0 auto;
+    width: 234px;
+    padding: 15px 65px;
+    border: 1px solid var(--dark);
+    font-size: 16px;
+    border-radius: 30px;
+    transition: 0.3s ease-in-out;
+}
+.form-btn:hover {
+    background-color: var(--dark);
+    color: var(--light);
+}
+/* contact */
+
+/* footer */
+.footer {
+    padding: 100px 0;
+    background-color: var(--black);
+    text-align: center;
+}
+.footer .logo {
+    margin-bottom: 13px;
+}
+/* footer */
